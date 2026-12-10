@@ -1,0 +1,40 @@
+Bar Bending Schedule (BBS) kaise banate hain
+Quantity estimation ke basic rules
+Rate analysis kya hota hai aur kaise nikalte hain
+Measurement Book (MB) kaise bharte hain
+RA Bill (Running Account Bill) kaise banta hai
+Final Bill banane ka step by step process
+Brickwork ki quantity estimation
+RCC slab ka quantity aur steel calculation
+Beam ka bar bending schedule
+Column ka bar bending schedule
+Plaster aur painting ka estimate
+Excavation ki quantity nikalna (long wall short wall method)
+Centre line method se foundation estimate
+Concrete mix design basics M20 M25
+Cement, sand, aggregate ki quantity per cum
+Tender documents aur BOQ kya hota hai
+BOQ (Bill of Quantities) kaise banate hain
+Escalation clause aur price variation
+Security deposit aur retention money
+Extra item aur deviation statement
+Schedule of Rates (SOR) kaise use karein
+Contractor bill me common galtiyan
+Steel reinforcement weight formula (D^2/162)
+Tiles flooring ka estimate
+Waterproofing ke items aur billing
+Earthwork in embankment ka measurement
+Road work estimate basics
+Culvert aur drain ka estimate
+Site pe daily progress report kaise banayein
+Material reconciliation kya hai
+GST aur TDS contractor bill me
+Labour rate analysis
+Shuttering/formwork ka measurement
+Lintel aur sunshade ka BBS
+Staircase ka estimate aur BBS
+Septic tank aur water tank estimate
+Contract types: item rate, lump sum, percentage rate
+Measurement ke IS 1200 rules
+Billing me deduction of openings ke rules
+Site engineer ke liye Excel formulas for billing
